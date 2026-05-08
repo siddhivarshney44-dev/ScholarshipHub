@@ -4,7 +4,7 @@
 
 /* CSS Variables - Design Tokens */
 :root {
-  
+
   --primary: #4f6dff;
   --primary-soft: #dbe4ff;
   --secondary: #ffb703;
@@ -41,6 +41,7 @@
 }
 
 /* Reset */
+
 *,
 *::before,
 *::after {
