@@ -118,21 +118,8 @@ function Home() {
         </div>
 
         {/* Hero Illustration */}
-        <div style={styles.heroIllustration} aria-hidden="true">
-          <div style={styles.illustrationCard}>
-            <div style={styles.illCardIcon}>🎓</div>
-            <div style={styles.illCardTitle}>22+ Scholarships</div>
-            <div style={styles.illCardSub}>Updated 2025-26</div>
-          </div>
-          <div style={{ ...styles.illustrationCard, ...styles.illCard2 }}>
-            <div style={styles.illCardIcon}>⭐</div>
-            <div style={styles.illCardTitle}>Save Favourites</div>
-          </div>
-          <div style={{ ...styles.illustrationCard, ...styles.illCard3 }}>
-            <div style={styles.illCardIcon}>🔔</div>
-            <div style={styles.illCardTitle}>Deadline Alerts</div>
-          </div>
-        </div>
+        {/* <div style={styles.heroIllustration} aria-hidden="true">
+        </div> */}
       </section>
 
       {/* ===== STATS SECTION ===== */}
@@ -277,7 +264,7 @@ const styles = {
 
   // Hero
   hero: {
-    background: 'linear-gradient(135deg, #1e1b4b 0%, #312e81 40%, #4338ca 70%, #4f46e5 100%)',
+    background: 'var(--bg-main)',
     minHeight: '560px',
     display: 'flex',
     alignItems: 'center',
@@ -291,49 +278,50 @@ const styles = {
     position: 'absolute',
     inset: 0,
     pointerEvents: 'none',
+    background: 'radial-gradient(circle at top left, rgba(79,109,255,0.12), transparent 35%), radial-gradient(circle at bottom right, rgba(255,183,3,0.12), transparent 30%)',
   },
   heroBubble1: {
     position: 'absolute',
-    width: '400px',
-    height: '400px',
+    width: '320px',
+    height: '320px',
     borderRadius: '50%',
-    background: 'rgba(165, 180, 252, 0.1)',
-    top: '-100px',
-    right: '200px',
+    background: 'rgba(79, 109, 255, 0.12)',
+    top: '-120px',
+    right: '160px',
   },
   heroBubble2: {
     position: 'absolute',
-    width: '200px',
-    height: '200px',
+    width: '180px',
+    height: '180px',
     borderRadius: '50%',
-    background: 'rgba(99, 102, 241, 0.2)',
-    bottom: '-50px',
-    left: '200px',
+    background: 'rgba(255, 183, 3, 0.16)',
+    bottom: '-60px',
+    left: '180px',
   },
   heroBubble3: {
     position: 'absolute',
-    width: '120px',
-    height: '120px',
+    width: '100px',
+    height: '100px',
     borderRadius: '50%',
-    background: 'rgba(245, 158, 11, 0.15)',
+    background: 'rgba(79, 109, 255, 0.08)',
     top: '40px',
     left: '40%',
   },
   heroContent: {
     flex: 1,
-    maxWidth: '600px',
+    maxWidth: '580px',
     position: 'relative',
     zIndex: 1,
   },
   heroBadge: {
     display: 'inline-block',
-    background: 'rgba(165, 180, 252, 0.2)',
-    border: '1px solid rgba(165, 180, 252, 0.3)',
+    background: '#f8faff',
+    border: '1px solid #e2e8f0',
     borderRadius: '999px',
-    padding: '6px 16px',
+    padding: '8px 18px',
     fontSize: '13px',
     fontWeight: 600,
-    color: '#a5b4fc',
+    color: '#475569',
     marginBottom: '20px',
     letterSpacing: '0.3px',
   },
@@ -341,23 +329,20 @@ const styles = {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '3rem',
     fontWeight: 800,
-    color: '#ffffff',
-    lineHeight: 1.15,
+    color: '#112d4e',
+    lineHeight: 1.08,
     marginBottom: '20px',
     letterSpacing: '-0.5px',
   },
   heroHighlight: {
-    background: 'linear-gradient(135deg, #a5b4fc, #f59e0b)',
-    WebkitBackgroundClip: 'text',
-    WebkitTextFillColor: 'transparent',
-    backgroundClip: 'text',
+    color: '#4f6dff',
   },
   heroSubtitle: {
     fontSize: '16px',
-    color: '#c7d2fe',
-    lineHeight: 1.7,
+    color: '#475569',
+    lineHeight: 1.8,
     marginBottom: '32px',
-    maxWidth: '480px',
+    maxWidth: '520px',
   },
   heroSearch: {
     display: 'flex',
@@ -365,13 +350,14 @@ const styles = {
     background: '#ffffff',
     borderRadius: '14px',
     overflow: 'hidden',
-    boxShadow: '0 8px 32px rgba(0,0,0,0.25)',
-    maxWidth: '540px',
-    border: '2px solid rgba(165, 180, 252, 0.3)',
+    boxShadow: '0 10px 28px rgba(15, 23, 42, 0.08)',
+    maxWidth: '560px',
+    border: '1px solid #e2e8f0',
   },
   heroSearchIcon: {
     padding: '0 16px',
     fontSize: '18px',
+    color: '#4f6dff',
   },
   heroSearchInput: {
     flex: 1,
@@ -379,12 +365,12 @@ const styles = {
     outline: 'none',
     padding: '16px 0',
     fontSize: '15px',
-    color: '#1e1b4b',
+    color: '#112d4e',
     background: 'transparent',
     fontFamily: "'Inter', sans-serif",
   },
   heroSearchBtn: {
-    background: 'linear-gradient(135deg, #4f46e5, #6366f1)',
+    background: '#4f6dff',
     color: '#ffffff',
     border: 'none',
     padding: '16px 24px',
@@ -404,15 +390,15 @@ const styles = {
   },
   chipsLabel: {
     fontSize: '13px',
-    color: '#a5b4fc',
+    color: '#4f6dff',
     fontWeight: 600,
   },
   chip: {
-    background: 'rgba(255,255,255,0.12)',
-    border: '1px solid rgba(255,255,255,0.2)',
+    background: '#eef2ff',
+    border: '1px solid #dbe4ff',
     borderRadius: '999px',
-    padding: '4px 14px',
-    color: '#e0e7ff',
+    padding: '6px 16px',
+    color: '#112d4e',
     fontSize: '13px',
     fontWeight: 600,
     cursor: 'pointer',
@@ -420,52 +406,51 @@ const styles = {
     fontFamily: "'Inter', sans-serif",
   },
   heroIllustration: {
-    position: 'relative',
-    width: '260px',
-    height: '200px',
+    width: '320px',
     flexShrink: 0,
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
+    position: 'relative',
+    zIndex: 1,
   },
-  illustrationCard: {
-    background: 'rgba(255,255,255,0.12)',
-    backdropFilter: 'blur(12px)',
-    border: '1px solid rgba(255,255,255,0.2)',
-    borderRadius: '16px',
-    padding: '16px 20px',
-    position: 'absolute',
+  studentGrid: {
+    display: 'grid',
+    gap: '16px',
+    width: '100%',
+  },
+  studentCard: {
+    background: '#ffffff',
+    border: '1px solid #e2e8f0',
+    borderRadius: '22px',
+    padding: '18px',
+    display: 'grid',
+    gap: '10px',
     textAlign: 'center',
-    minWidth: '130px',
+    boxShadow: '0 10px 24px rgba(15, 23, 42, 0.05)',
   },
-  illCard2: {
-    top: '0px',
-    right: '-20px',
-    transform: 'rotate(5deg)',
+  studentEmoji: {
+    fontSize: '30px',
   },
-  illCard3: {
-    bottom: '-20px',
-    left: '0px',
-    transform: 'rotate(-4deg)',
-  },
-  illCardIcon: {
-    fontSize: '28px',
-    marginBottom: '6px',
-  },
-  illCardTitle: {
-    color: '#fff',
-    fontWeight: 700,
-    fontSize: '13px',
+  studentName: {
     fontFamily: "'Poppins', sans-serif",
+    fontSize: '16px',
+    fontWeight: 800,
+    color: '#112d4e',
   },
-  illCardSub: {
-    color: '#c7d2fe',
-    fontSize: '11px',
+  studentCaption: {
+    fontSize: '13px',
+    color: '#475569',
+    fontWeight: 600,
+  },
+  studentDetail: {
+    fontSize: '13px',
+    color: '#6b7280',
   },
 
   // Stats
   statsSection: {
-    background: 'linear-gradient(135deg, #312e81, #4338ca)',
+    background: 'var(--bg-main)',
     padding: '32px 60px',
   },
   statsGrid: {
@@ -476,28 +461,29 @@ const styles = {
     gap: '20px',
   },
   statCard: {
-    background: 'rgba(255,255,255,0.1)',
-    backdropFilter: 'blur(8px)',
-    border: '1px solid rgba(255,255,255,0.15)',
-    borderRadius: '16px',
+    background: '#ffffff',
+    border: '1px solid #e2e8f0',
+    borderRadius: '20px',
     padding: '24px',
     textAlign: 'center',
     transition: 'all 0.25s ease',
+    boxShadow: '0 10px 24px rgba(15, 23, 42, 0.05)',
   },
   statIcon: {
     fontSize: '32px',
     marginBottom: '8px',
+    color: '#4f6dff',
   },
   statValue: {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '2rem',
     fontWeight: 800,
-    color: '#ffffff',
+    color: '#112d4e',
     lineHeight: 1,
   },
   statLabel: {
     fontSize: '13px',
-    color: '#c7d2fe',
+    color: '#475569',
     fontWeight: 500,
     marginTop: '6px',
   },
@@ -638,13 +624,14 @@ const styles = {
     textAlign: 'center',
     marginTop: '8px',
     padding: '10px',
-    background: 'linear-gradient(135deg, #4f46e5, #6366f1)',
+    background: '#4f6dff',
     color: '#fff',
-    borderRadius: '10px',
+    borderRadius: '12px',
     fontWeight: 700,
     fontSize: '13px',
     textDecoration: 'none',
     transition: 'all 0.2s',
+    boxShadow: '0 10px 24px rgba(79, 109, 255, 0.12)',
   },
   viewAllCenter: {
     textAlign: 'center',
@@ -652,28 +639,30 @@ const styles = {
   viewAllBig: {
     display: 'inline-block',
     padding: '14px 40px',
-    background: 'linear-gradient(135deg, #4f46e5, #6366f1)',
+    background: '#4f6dff',
     color: '#fff',
-    borderRadius: '12px',
+    borderRadius: '14px',
     fontWeight: 700,
     fontSize: '16px',
     textDecoration: 'none',
-    boxShadow: '0 4px 16px rgba(79,70,229,0.3)',
+    boxShadow: '0 10px 24px rgba(79, 109, 255, 0.18)',
     transition: 'all 0.25s ease',
   },
 
   // Why Section
   whyGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))',
-    gap: '24px',
-    marginTop: '40px',
+    gridTemplateColumns: 'repeat(4, minmax(220px, 1fr))',
+    gap: '32px',
+    margin: '40px auto 0',
+    maxWidth: '1280px',
+    justifyContent: 'center',
   },
   whyCard: {
     background: '#ffffff',
     border: '1.5px solid #e8ecf4',
     borderRadius: '16px',
-    padding: '28px 20px',
+    padding: '28px 24px',
     textAlign: 'center',
     boxShadow: '0 2px 12px rgba(79,70,229,0.05)',
   },

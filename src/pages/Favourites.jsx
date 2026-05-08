@@ -169,8 +169,9 @@ const styles = {
     gap: '16px',
   },
   pageHeader: {
-    background: 'linear-gradient(135deg, #1e1b4b, #4338ca)',
+    background: '#eef2ff',
     padding: '40px 60px',
+    borderBottom: '1px solid #e2e8f0',
   },
   pageHeaderInner: {
     maxWidth: '1200px',
@@ -185,12 +186,12 @@ const styles = {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '2rem',
     fontWeight: 800,
-    color: '#ffffff',
+    color: '#112d4e',
     marginBottom: '8px',
   },
   pageSubtitle: {
     fontSize: '15px',
-    color: '#c7d2fe',
+    color: '#475569',
   },
   clearBtn: {
     background: '#fee2e2',
@@ -256,13 +257,13 @@ const styles = {
   browseBtn: {
     display: 'inline-block',
     padding: '14px 36px',
-    background: 'linear-gradient(135deg, #4f46e5, #6366f1)',
+    background: '#4f6dff',
     color: '#fff',
-    borderRadius: '12px',
+    borderRadius: '14px',
     fontWeight: 700,
     fontSize: '15px',
     textDecoration: 'none',
-    boxShadow: '0 4px 16px rgba(79,70,229,0.3)',
+    boxShadow: '0 10px 24px rgba(79, 109, 255, 0.16)',
   },
   cardsGrid: {
     display: 'grid',

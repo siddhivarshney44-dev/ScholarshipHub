@@ -213,21 +213,21 @@ function Dashboard() {
                   placeholder="Min"
                   value={minAmount}
                   onChange={(e) => setMinAmount(e.target.value)}
-                  style={{ ...styles.input, flex: 1 }}
+                  style={styles.input}
                   min="0"
                 />
-                <span style={{ color: '#94a3b8', fontSize: '14px' }}>–</span>
                 <input
                   id="max-amount"
                   type="number"
                   placeholder="Max"
                   value={maxAmount}
                   onChange={(e) => setMaxAmount(e.target.value)}
-                  style={{ ...styles.input, flex: 1 }}
+                  style={styles.input}
                   min="0"
                 />
               </div>
             </div>
+
 
             {/* Sort */}
             <div style={styles.filterGroup}>
@@ -335,8 +335,9 @@ const styles = {
     fontWeight: 500,
   },
   pageHeader: {
-    background: 'linear-gradient(135deg, #1e1b4b, #4338ca)',
+    background: '#eef2ff',
     padding: '40px 60px',
+    borderBottom: '1px solid #e2e8f0',
   },
   pageHeaderInner: {
     maxWidth: '1200px',
@@ -346,12 +347,12 @@ const styles = {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '2rem',
     fontWeight: 800,
-    color: '#ffffff',
+    color: '#112d4e',
     marginBottom: '8px',
   },
   pageSubtitle: {
     fontSize: '15px',
-    color: '#c7d2fe',
+    color: '#475569',
     fontWeight: 400,
   },
   layout: {
@@ -395,12 +396,12 @@ const styles = {
     color: '#1e1b4b',
   },
   resetBtn: {
-    background: '#fee2e2',
-    color: '#dc2626',
+    background: '#4f6dff',
+    color: '#ffffff',
     border: 'none',
-    borderRadius: '6px',
-    padding: '4px 10px',
-    fontSize: '12px',
+    borderRadius: '10px',
+    padding: '10px 14px',
+    fontSize: '13px',
     fontWeight: 700,
     cursor: 'pointer',
     transition: 'all 0.2s',
@@ -439,9 +440,10 @@ const styles = {
   },
   amountRow: {
     display: 'flex',
-    alignItems: 'center',
+    flexDirection: 'column',
     gap: '8px',
   },
+
   favToggle: (active) => ({
     width: '100%',
     padding: '10px',
@@ -525,16 +527,16 @@ const styles = {
     margin: '0 auto 24px',
   },
   emptyBtn: {
-    background: 'linear-gradient(135deg, #4f46e5, #6366f1)',
+    background: '#4f6dff',
     color: '#fff',
     border: 'none',
-    borderRadius: '10px',
+    borderRadius: '12px',
     padding: '12px 28px',
     fontWeight: 700,
     fontSize: '15px',
     cursor: 'pointer',
     fontFamily: "'Inter', sans-serif",
-    boxShadow: '0 4px 12px rgba(79,70,229,0.3)',
+    boxShadow: '0 10px 24px rgba(79, 109, 255, 0.16)',
   },
 };
 

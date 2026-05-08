@@ -24,7 +24,7 @@ function Footer() {
           <div style={styles.col}>
             <div style={styles.brand}>
               <span style={{ fontSize: '28px' }}>🎓</span>
-              <span style={styles.brandName}>Scholar<span style={{ color: '#a5b4fc' }}>Path</span></span>
+              <span style={styles.brandName}>Scholar<span style={{ color: '#ffb703' }}>Path</span></span>
             </div>
             <p style={styles.about}>
               Helping Indian students discover and access scholarships from government, state, and private organizations. Your educational journey starts here.
@@ -103,9 +103,10 @@ function Footer() {
 
 const styles = {
   footer: {
-    background: 'linear-gradient(135deg, #1e1b4b 0%, #312e81 100%)',
-    color: '#c7d2fe',
+    background: '#ffffff',
+    color: '#475569',
     marginTop: 'auto',
+    borderTop: '1px solid #e2e8f0',
   },
   wave: {
     marginBottom: '-2px',
@@ -113,12 +114,12 @@ const styles = {
   content: {
     maxWidth: '1200px',
     margin: '0 auto',
-    padding: '48px 20px 32px',
+    padding: '40px 20px 28px',
   },
   grid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-    gap: '40px',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+    gap: '32px',
   },
   col: {
     display: 'flex',
@@ -134,13 +135,13 @@ const styles = {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '22px',
     fontWeight: 800,
-    color: '#ffffff',
+    color: '#112d4e',
   },
   about: {
     fontSize: '14px',
     lineHeight: 1.7,
-    color: '#94a3b8',
-    maxWidth: '260px',
+    color: '#64748b',
+    maxWidth: '280px',
   },
   socials: {
     display: 'flex',
@@ -150,14 +151,14 @@ const styles = {
   socialBtn: {
     width: '36px',
     height: '36px',
-    borderRadius: '8px',
-    background: 'rgba(255,255,255,0.1)',
-    border: '1px solid rgba(255,255,255,0.15)',
+    borderRadius: '10px',
+    background: '#eef2ff',
+    border: '1px solid #e2e8f0',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
     fontSize: '14px',
-    color: '#c7d2fe',
+    color: '#475569',
     textDecoration: 'none',
     transition: 'all 0.2s',
     cursor: 'pointer',
@@ -166,19 +167,19 @@ const styles = {
     fontFamily: "'Poppins', sans-serif",
     fontSize: '15px',
     fontWeight: 700,
-    color: '#ffffff',
+    color: '#112d4e',
     marginBottom: '4px',
     paddingBottom: '8px',
-    borderBottom: '2px solid rgba(165, 180, 252, 0.3)',
+    borderBottom: '2px solid #eef2ff',
   },
   linkList: {
     listStyle: 'none',
     display: 'flex',
     flexDirection: 'column',
-    gap: '8px',
+    gap: '10px',
   },
   footerLink: {
-    color: '#94a3b8',
+    color: '#475569',
     textDecoration: 'none',
     fontSize: '14px',
     transition: 'color 0.2s',
@@ -190,11 +191,11 @@ const styles = {
     alignItems: 'flex-start',
     gap: '8px',
     fontSize: '14px',
-    color: '#94a3b8',
+    color: '#64748b',
   },
   divider: {
     height: '1px',
-    background: 'rgba(255,255,255,0.1)',
+    background: '#e2e8f0',
     margin: '32px 0 24px',
   },
   bottom: {
@@ -206,11 +207,11 @@ const styles = {
   },
   copyright: {
     fontSize: '14px',
-    color: '#94a3b8',
+    color: '#64748b',
   },
   disclaimer: {
     fontSize: '12px',
-    color: '#64748b',
+    color: '#6b7280',
     fontStyle: 'italic',
   },
 };
