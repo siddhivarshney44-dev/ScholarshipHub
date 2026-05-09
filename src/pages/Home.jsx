@@ -105,7 +105,7 @@ function Home() {
           {/* Quick category chips */}
           <div style={styles.quickChips}>
             <span style={styles.chipsLabel}>Popular:</span>
-            {['NSP', 'Girls', 'OBC', 'Merit', 'SC/ST'].map((chip) => (
+            {['NSP', 'Girls', 'OBC', 'Merit', 'SC/ST','Gen'].map((chip) => (
               <button
                 key={chip}
                 onClick={() => navigate(`/dashboard?search=${chip}`)}
