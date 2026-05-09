@@ -56,7 +56,7 @@ function Favourites() {
       <div style={styles.pageHeader}>
         <div style={styles.pageHeaderInner}>
           <div>
-            <h1 style={styles.pageTitle}>⭐ My Favourites</h1>
+            <h1 style={styles.pageTitle}>❤️ My Favourites</h1>
             <p style={styles.pageSubtitle}>
               Scholarships you've saved for easy access
             </p>
@@ -78,7 +78,7 @@ function Favourites() {
         {/* Count badge */}
         {favouriteScholarships.length > 0 && (
           <div style={styles.countBadge}>
-            <span>⭐</span>
+            <span>❤️</span>
             <span><strong>{favouriteScholarships.length}</strong> scholarship{favouriteScholarships.length !== 1 ? 's' : ''} saved</span>
           </div>
         )}
@@ -86,7 +86,7 @@ function Favourites() {
         {/* Empty State */}
         {favouriteScholarships.length === 0 ? (
           <div style={styles.emptyState}>
-            <div style={styles.emptyIcon}>⭐</div>
+            <div style={styles.emptyIcon}>❤️</div>
             <h2 style={styles.emptyTitle}>No Favourites Yet</h2>
             <p style={styles.emptyText}>
               You haven't saved any scholarships yet. Browse the dashboard and click the ☆ star button on any scholarship to save it here.
