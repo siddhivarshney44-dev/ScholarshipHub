@@ -90,7 +90,7 @@ function Footer() {
         {/* Copyright */}
         <div style={styles.bottom}>
           <p style={styles.copyright}>
-            © {currentYear} ScholarPath. Made with ❤️ for Indian Students.
+            © {currentYear} ScholarPath. Made with ❤️ for Students.
           </p>
           <p style={styles.disclaimer}>
             This is an educational project. Always verify scholarships at official portals.
