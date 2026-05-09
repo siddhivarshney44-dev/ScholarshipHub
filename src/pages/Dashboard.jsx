@@ -276,7 +276,7 @@ function Dashboard() {
               {filterCategory && <span style={styles.filterChip}>🏷️ {filterCategory}</span>}
               {filterState && <span style={styles.filterChip}>📍 {filterState}</span>}
               {minAmount && <span style={styles.filterChip}>💰 Min ₹{Number(minAmount).toLocaleString('en-IN')}</span>}
-              {maxAmount && <span style={styles.filterChip}>💰 Max ₹{Number(maxAmount).toLocaleString('en-IN')}</span>}
+              {maxAmount && <span style={styles.filterChip}> Max ₹{Number(maxAmount).toLocaleString('en-IN')}</span>}
               {showFavouritesOnly && <span style={{ ...styles.filterChip, background: '#fef3c7', color: '#b45309', border: '1px solid #fde68a' }}>⭐ Favourites</span>}
             </div>
           )}
