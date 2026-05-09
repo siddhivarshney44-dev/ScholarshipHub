@@ -82,8 +82,8 @@ function Header() {
       {menuOpen && (
         <div style={styles.mobileMenu}>
           <Link to="/" style={styles.mobileLink} onClick={() => setMenuOpen(false)}>🏠 Home</Link>
-          <Link to="/dashboard" style={styles.mobileLink} onClick={() => setMenuOpen(false)}>📋 Dashboard</Link>
-          <Link to="/favourites" style={styles.mobileLink} onClick={() => setMenuOpen(false)}>⭐ Favourites</Link>
+          <Link to="/dashboard" style={styles.mobileLink} onClick={() => setMenuOpen(false)}>🖥️ Dashboard</Link>
+          <Link to="/favourites" style={styles.mobileLink} onClick={() => setMenuOpen(false)}>❤️ Favourites</Link>
           <form onSubmit={(e) => { handleSearch(e); setMenuOpen(false); }} style={{ padding: '8px 16px' }}>
             <input
               type="text"
